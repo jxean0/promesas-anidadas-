@@ -1,0 +1,87 @@
+body {
+  font-family: arial;
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+#div1 {
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+input {
+  padding: 6px;
+  width: 60px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 6px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #aaa;
+}
+
+.step {
+  display: inline-block;
+  border: 1px solid #ccc;
+  padding: 2px 10px;
+  margin: 6px 3px;
+  font-size: 13px;
+  color: #aaa;
+  border-radius: 4px;
+}
+
+.step.activo     { color: #1976d2; border-color: #1976d2; }
+.step.listo      { color: #4caf50; border-color: #4caf50; }
+.step.error-step { color: red;     border-color: red;     }
+
+#contenedor {
+  margin-top: 12px;
+}
+
+.tarjeta {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.tarjeta h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.tarjeta p {
+  margin: 4px 0;
+}
+
+.ultimo {
+  border-color: #4caf50;
+}
+
+.cargando {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}

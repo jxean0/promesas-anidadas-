@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Buscar usuario</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h2>Consulta de perfil</h2>
+
+  <input type="number" id="campo" placeholder="ID">
+  <button id="boton">Buscar</button>
+
+  <div id="div1">
+    <span class="step" id="paso1">Usuario</span>
+    <span class="step" id="paso2">Pedidos</span>
+    <span class="step" id="paso3">Detalle</span>
+  </div>
+
+  <div id="contenedor"></div>
+
+  <template id="plantilla1">
+    <div class="tarjeta">
+      <h3>Datos del usuario</h3>
+      <p><b>Nombre:</b> <span id="nombre1"></span></p>
+      <p><b>Email:</b>  <span id="email1"></span></p>
+      <p><b>Ciudad:</b> <span id="ciudad1"></span></p>
+    </div>
+  </template>
+
+  <template id="plantilla2">
+    <div class="tarjeta">
+      <h3>Pedidos</h3>
+      <div id="lista"></div>
+    </div>
+  </template>
+
+  <template id="plantilla3">
+    <p>
+      <b id="nombre2"></b> — $<span id="precio2"></span>
+      (<span id="estado2"></span>)
+    </p>
+  </template>
+
+  <template id="plantilla4">
+    <div class="tarjeta ultimo">
+      <h3>Ultimo pedido</h3>
+      <p><b>Nombre:</b> <span id="nombre3"></span></p>
+      <p><b>Precio:</b> $<span id="precio3"></span></p>
+      <p><b>Estado:</b> <span id="estado3"></span></p>
+    </div>
+  </template>
+
+  
+  <script src="app.js"></script>
+</body>
+</html>
